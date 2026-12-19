@@ -9,5 +9,5 @@
     "minimumReleaseAge": null,
     "automerge": false
   },
-  "dependencyDashboardOSVVulnerabilitySummary": "unresolved"
+  "dependencyDashboard": { "osvVulnerabilitySummary": "unresolved" }
 }
