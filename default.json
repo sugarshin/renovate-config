@@ -16,5 +16,5 @@
   "configMigration": true,
   "prConcurrentLimit": 10,
   "osvVulnerabilityAlerts": true,
-  "dependencyDashboardOSVVulnerabilitySummary": "unresolved"
+  "dependencyDashboard": { "osvVulnerabilitySummary": "unresolved" }
 }
